@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="NubWpcJ352IIc2ggfRWa" name="Page-1">
-        <mxGraphModel dx="1501" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+        <mxGraphModel dx="1609" dy="603" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -80,6 +80,15 @@
                 </mxCell>
                 <mxCell id="VXMswgfdOSabgBPgtVen-28" parent="VXMswgfdOSabgBPgtVen-27" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=1 4;" value="1. Eventually, AWS terminates the execution environment." vertex="1">
                     <mxGeometry height="40" width="310" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="VXMswgfdOSabgBPgtVen-38" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="&lt;b&gt;Scalability&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="110" width="350" x="-140" y="1620" as="geometry"/>
+                </mxCell>
+                <mxCell id="VXMswgfdOSabgBPgtVen-39" parent="VXMswgfdOSabgBPgtVen-38" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=1 4;" value="Suppose 100 requests arrive simultaneously and each execution environment handles one invocation at a time." vertex="1">
+                    <mxGeometry height="40" width="350" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="VXMswgfdOSabgBPgtVen-40" parent="VXMswgfdOSabgBPgtVen-38" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=1 4;" value="AWS may create multiple execution environments to handle the concurrency." vertex="1">
+                    <mxGeometry height="40" width="350" y="70" as="geometry"/>
                 </mxCell>
                 <mxCell id="VXMswgfdOSabgBPgtVen-19" parent="1" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;&lt;p&gt;Node.js runtime is paused.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Memory state is retained.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Global variables remain in memory.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Existing connections might remain available.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
                     <mxGeometry height="200" width="310" x="710" y="990" as="geometry"/>
